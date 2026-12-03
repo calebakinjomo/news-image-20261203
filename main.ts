@@ -261,12 +261,13 @@ function iconMissile(cx: number, cy: number): void {
   fillRect(cx + 12, cy + 12, 14, 10, INK);
   fillRect(cx + 30, cy + 4, 12, 18, INK);
   fillRect(cx + 46, cy + 12, 12, 10, INK);
-  // missile body (diagonal) + streaks
-  line(cx - 52, cy - 26, cx - 18, cy - 6, RED, 5);
+  // missile body (diagonal) + streaks — thick so it reads at a glance
+  line(cx - 52, cy - 26, cx - 18, cy - 6, RED, 8);
   fillPolygon([[cx - 20, cy - 8], [cx - 6, cy - 2], [cx - 14, cy + 4]], RED);
-  line(cx - 58, cy - 18, cx - 34, cy - 8, GREY, 2);
-  line(cx - 56, cy - 30, cx - 36, cy - 20, GREY, 2);
-  // burst
+  line(cx - 58, cy - 18, cx - 34, cy - 8, GREY, 3);
+  line(cx - 56, cy - 30, cx - 36, cy - 20, GREY, 3);
+  // burst: larger gold core with a red ring so the impact reads clearly
+  fillCircle(cx - 2, cy + 2, 7, RED);
   fillCircle(cx - 2, cy + 2, 4, GOLD);
 }
 
